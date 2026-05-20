@@ -1,3 +1,22 @@
+######MEITAV CONFIG##########
+MEITAV_LOGIN_URL = "https://www.meitavds.co.il/login"
+MEITAV_PORTFOLIO_URL = "https://www.meitavds.co.il/portfolio"
+MEITAV_PERFORMANCE_URL = "https://www.meitavds.co.il/performance"
+
+# Credentials - replace with your actual values or use environment variables
+import os
+MEITAV_USERNAME = os.environ.get("MEITAV_USERNAME", "YOUR_ID_NUMBER")
+MEITAV_PASSWORD = os.environ.get("MEITAV_PASSWORD", "YOUR_PASSWORD")
+
+# CSS selectors - update if Meitav changes their site structure
+MEITAV_USERNAME_FIELD = "username"
+MEITAV_PASSWORD_FIELD = "password"
+MEITAV_SUBMIT_BUTTON = "loginBtn"
+MEITAV_HOLDINGS_TABLE_SELECTOR = "table.holdings-table"
+MEITAV_PERFORMANCE_TABLE_SELECTOR = "table.performance-table"
+
+MEITAV_OUTPUT_JSON_PATH = "/home/developer/projects/FinalProject/LoadData/meitav_investment_data.json"
+
 ######KAFKA CONFIG###########
 KAFKA_BROKER = "course-kafka:9092" 
 KAFKA_TOPIC = 'Customer_Support'  

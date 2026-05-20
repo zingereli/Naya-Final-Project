@@ -1,4 +1,6 @@
 pip install textblob
-pip install minio 
+pip install minio
 pip install pyspark
 pip install pandas
+pip install selenium
+pip install webdriver-manager
